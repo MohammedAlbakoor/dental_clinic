@@ -1,0 +1,46 @@
+﻿[
+    {
+        "page":  "startup",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_startup.png"
+    },
+    {
+        "page":  "patients",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_patients.png"
+    },
+    {
+        "page":  "appointments",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_appointments.png"
+    },
+    {
+        "page":  "visits",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_visits.png"
+    },
+    {
+        "page":  "dental_chart",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_dental_chart.png"
+    },
+    {
+        "page":  "invoices",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_invoices.png"
+    },
+    {
+        "page":  "payments",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_payments.png"
+    },
+    {
+        "page":  "accounting",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_accounting.png"
+    },
+    {
+        "page":  "inventory",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_inventory.png"
+    },
+    {
+        "page":  "purchases",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_purchases.png"
+    },
+    {
+        "page":  "suppliers",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_suppliers.png"
+    }
+]

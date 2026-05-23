@@ -1,0 +1,68 @@
+﻿[
+    {
+        "area":  "Purchases",
+        "name":  "purchase create corrected payload",
+        "status":  "pass",
+        "detail":  "019e39a3-ec0c-70ac-b01c-fd7720319d02"
+    },
+    {
+        "area":  "Assets",
+        "name":  "asset create",
+        "status":  "pass",
+        "detail":  "019e39a3-ee30-7010-8015-36353a9ada31"
+    },
+    {
+        "area":  "Settings",
+        "name":  "settings schema",
+        "status":  "pass",
+        "detail":  "props=9"
+    },
+    {
+        "area":  "Reports",
+        "name":  "dashboard report",
+        "status":  "pass",
+        "detail":  "keys=7"
+    },
+    {
+        "area":  "Reports",
+        "name":  "export queue/generate",
+        "status":  "pass",
+        "detail":  "queued"
+    },
+    {
+        "area":  "Notifications",
+        "name":  "notification center list",
+        "status":  "pass",
+        "detail":  "count=1"
+    },
+    {
+        "area":  "Notifications",
+        "name":  "preferences load",
+        "status":  "pass",
+        "detail":  "count=5"
+    },
+    {
+        "area":  "Sync",
+        "name":  "sync status",
+        "status":  "pass",
+        "detail":  "ok"
+    },
+    {
+        "area":  "Sync",
+        "name":  "sync pull selected entities",
+        "status":  "pass",
+        "detail":  "changes=4"
+    },
+    {
+        "area":  "Portal",
+        "name":  "patient portal token show",
+        "status":  "pass",
+        "detail":  null
+    },
+    {
+        "area":  "Backup",
+        "name":  "manual backup queue",
+        "status":  "pass",
+        "detail":  "completed"
+    }
+]

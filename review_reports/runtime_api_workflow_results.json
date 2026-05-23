@@ -1,0 +1,97 @@
+﻿[
+    {
+        "name":  "Auth login",
+        "status":  "pass",
+        "detail":  "admin@example.com"
+    },
+    {
+        "name":  "Auth protected profile",
+        "status":  "pass",
+        "detail":  null
+    },
+    {
+        "name":  "Create patient",
+        "status":  "pass",
+        "detail":  "019e3812-67e3-70e3-9642-4faca20c0090"
+    },
+    {
+        "name":  "Edit patient",
+        "status":  "pass",
+        "detail":  "Runtime QA Patient Updated"
+    },
+    {
+        "name":  "Patient profile summary",
+        "status":  "pass",
+        "detail":  "balance=0"
+    },
+    {
+        "name":  "Dental chart item",
+        "status":  "pass",
+        "detail":  "019e3812-6a4d-7363-bc25-58f437b2aa13"
+    },
+    {
+        "name":  "Tooth clinical note",
+        "status":  "pass",
+        "detail":  "019e3812-6b34-7208-bc03-46ffde718426"
+    },
+    {
+        "name":  "Create appointment",
+        "status":  "pass",
+        "detail":  "019e3812-6c51-7278-95b6-e2a945be762a"
+    },
+    {
+        "name":  "Confirm appointment",
+        "status":  "pass",
+        "detail":  "confirmed"
+    },
+    {
+        "name":  "Create visit with tooth link",
+        "status":  "pass",
+        "detail":  "019e3812-6e9e-7222-b461-bee08fb3806a"
+    },
+    {
+        "name":  "Create treatment plan",
+        "status":  "pass",
+        "detail":  "019e3812-6fa1-7328-b5b2-685fbf1d64c2"
+    },
+    {
+        "name":  "Treatment plan workflow",
+        "status":  "pass",
+        "detail":  "approved"
+    },
+    {
+        "name":  "Create invoice linked to visit",
+        "status":  "pass",
+        "detail":  "019e3812-72b0-7167-b3e2-2db0de14f26b"
+    },
+    {
+        "name":  "Add payment",
+        "status":  "pass",
+        "detail":  "019e3812-74b8-713a-8585-17be9bf03285"
+    },
+    {
+        "name":  "Patient timeline",
+        "status":  "pass",
+        "detail":  "events=9"
+    },
+    {
+        "name":  "Notifications center API",
+        "status":  "pass",
+        "detail":  "items=0"
+    },
+    {
+        "name":  "Settings schema API",
+        "status":  "pass",
+        "detail":  "sections="
+    },
+    {
+        "name":  "Reports dashboard API",
+        "status":  "pass",
+        "detail":  "keys=7"
+    },
+    {
+        "name":  "Sync status API",
+        "status":  "pass",
+        "detail":  "pending="
+    }
+]

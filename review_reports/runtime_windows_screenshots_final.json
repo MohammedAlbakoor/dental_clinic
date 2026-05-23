@@ -1,0 +1,50 @@
+﻿[
+    {
+        "page":  "dashboard_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_dashboard_final.png"
+    },
+    {
+        "page":  "patients_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_patients_final.png"
+    },
+    {
+        "page":  "appointments_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_appointments_final.png"
+    },
+    {
+        "page":  "visits_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_visits_final.png"
+    },
+    {
+        "page":  "dental_chart_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_dental_chart_final.png"
+    },
+    {
+        "page":  "invoices_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_invoices_final.png"
+    },
+    {
+        "page":  "payments_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_payments_final.png"
+    },
+    {
+        "page":  "accounting_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_accounting_final.png"
+    },
+    {
+        "page":  "inventory_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_inventory_final.png"
+    },
+    {
+        "page":  "purchases_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_purchases_final.png"
+    },
+    {
+        "page":  "suppliers_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_suppliers_final.png"
+    },
+    {
+        "page":  "lab_works_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_lab_works_final.png"
+    }
+]

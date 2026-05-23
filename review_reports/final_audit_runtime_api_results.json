@@ -1,0 +1,116 @@
+﻿[
+    {
+        "area":  "Auth",
+        "name":  "valid login",
+        "status":  "pass",
+        "detail":  "admin@example.com"
+    },
+    {
+        "area":  "Auth",
+        "name":  "invalid login rejection",
+        "status":  "pass",
+        "detail":  "401/422 rejected"
+    },
+    {
+        "area":  "Branch",
+        "name":  "branch list",
+        "status":  "pass",
+        "detail":  "count=1"
+    },
+    {
+        "area":  "HR",
+        "name":  "doctor create",
+        "status":  "pass",
+        "detail":  "019e39a3-2afd-7132-9716-8d37c669a1a0"
+    },
+    {
+        "area":  "HR",
+        "name":  "employee create",
+        "status":  "pass",
+        "detail":  "019e39a3-2cc9-7006-b05b-37f5cab948fc"
+    },
+    {
+        "area":  "HR",
+        "name":  "attendance create",
+        "status":  "pass",
+        "detail":  "019e39a3-2eb1-700a-b129-8e92dab6d1dd"
+    },
+    {
+        "area":  "HR",
+        "name":  "payroll create",
+        "status":  "pass",
+        "detail":  "net=4050"
+    },
+    {
+        "area":  "HR",
+        "name":  "commission list",
+        "status":  "pass",
+        "detail":  "count=0"
+    },
+    {
+        "area":  "Patient",
+        "name":  "patient create",
+        "status":  "pass",
+        "detail":  "019e39a3-3367-7174-b1ef-295026f2dfba"
+    },
+    {
+        "area":  "Search",
+        "name":  "patient search/filter",
+        "status":  "pass",
+        "detail":  "count=1"
+    },
+    {
+        "area":  "Clinical",
+        "name":  "dental chart item",
+        "status":  "pass",
+        "detail":  "019e39a3-3749-7041-9d7d-603655cbaf5c"
+    },
+    {
+        "area":  "Visits",
+        "name":  "visit create tooth-linked",
+        "status":  "pass",
+        "detail":  "019e39a3-390f-712c-b7bc-ae58ebc9bb5a"
+    },
+    {
+        "area":  "Appointments",
+        "name":  "appointment create",
+        "status":  "pass",
+        "detail":  "019e39a3-3ad9-73e3-8c30-2c7b5517eecb"
+    },
+    {
+        "area":  "Treatment",
+        "name":  "treatment plan create",
+        "status":  "pass",
+        "detail":  "019e39a3-3c6e-7095-a720-29e3153cb334"
+    },
+    {
+        "area":  "Finance",
+        "name":  "invoice create",
+        "status":  "pass",
+        "detail":  "019e39a3-3e16-7260-8ba0-f10f9ae0d8bf"
+    },
+    {
+        "area":  "Finance",
+        "name":  "payment create",
+        "status":  "pass",
+        "detail":  "019e39a3-40c3-72dd-9608-1f5cbf94cb44"
+    },
+    {
+        "area":  "Inventory",
+        "name":  "inventory item create",
+        "status":  "pass",
+        "detail":  "019e39a3-4264-71b3-916e-8337163f9f10"
+    },
+    {
+        "area":  "Inventory",
+        "name":  "supplier create",
+        "status":  "pass",
+        "detail":  "019e39a3-43d9-7301-a0af-be8327b3361e"
+    },
+    {
+        "area":  "Runtime",
+        "name":  "exception",
+        "status":  "fail",
+        "detail":  "The remote server returned an error: (422) Unprocessable Content."
+    }
+]

@@ -1,0 +1,72 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+!backend/.env.local.example
+backend/env*.env
+backend/*env*.env
+backend/env - Copy.env
+
+# Local databases and private generated files
+backend/database/*.sqlite
+backend/database/*.sqlite-*
+backend/database/*.db
+backend/database/*.db-*
+backend/storage/app/private/**
+!backend/storage/app/private/.gitignore
+backend/storage/app/private/backups/**
+backend/storage/app/private/clinical_attachments/**
+backend/storage/app/private/reports/**
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/public/private/**
+backend/public/public/**
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release

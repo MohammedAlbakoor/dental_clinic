@@ -1,0 +1,22 @@
+﻿[
+    {
+        "page":  "sidebar_scrolled_down",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_sidebar_scrolled_down.png"
+    },
+    {
+        "page":  "doctors_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_doctors_final.png"
+    },
+    {
+        "page":  "employees_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_employees_final.png"
+    },
+    {
+        "page":  "assets_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_assets_final.png"
+    },
+    {
+        "page":  "reports_final",
+        "path":  "C:\\Users\\MD\\AndroidStudioProjects\\dental_clinic\\review_reports\\runtime_windows_reports_final.png"
+    }
+]

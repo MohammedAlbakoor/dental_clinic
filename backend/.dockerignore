@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+!.env.local.example
+env*.env
+*env*.env
+.git
+.phpunit.cache
+database/*.sqlite
+database/*.sqlite-*
+database/*.db
+database/*.db-*
+node_modules
+public/build
+storage/app/private
+storage/logs/*.log
+vendor
