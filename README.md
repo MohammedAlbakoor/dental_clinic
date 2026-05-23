@@ -335,3 +335,5 @@ Manual verification checklist after offline-related changes:
 - Revoke or reduce a user's permissions on the server, keep the client offline,
   and confirm blocked high-risk permissions remain unavailable until the next
   successful profile refresh.
+#   d e n t a l _ c l i n i c  
+ 
